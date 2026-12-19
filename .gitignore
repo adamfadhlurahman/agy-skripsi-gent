@@ -1,0 +1,34 @@
+# Python & temp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.kit_backup_*/
+.kit_output_manifest.json
+
+# Student private data & outputs (never commit personal thesis files)
+00. Pedoman Kampus/*.pdf
+00. Pedoman Kampus/*.docx
+00. Pedoman Kampus/*.pptx
+00. Pedoman Kampus/university_profile.json
+01. Literature/*.pdf
+02. Data & Analysis/*
+!02. Data & Analysis/.gitkeep
+03. Drafts/*
+!03. Drafts/*.example.json
+!03. Drafts/.gitkeep
+04. Output DOCX/*
+!04. Output DOCX/.gitkeep
+05. Voice Reference/*
+!05. Voice Reference/.gitkeep
+06. Output PPTX/*
+!06. Output PPTX/.gitkeep
+thesis_config.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp

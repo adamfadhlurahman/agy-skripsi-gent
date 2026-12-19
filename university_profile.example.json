@@ -1,0 +1,180 @@
+{
+  "$schema_note": "Single source of truth generated in Phase 0A from campus guideline PDF + user template + short confirmation Q&A. Prevents hallucination across DOCX, forms, audit, Sempro Studio, and PPTX.",
+  "profile_version": "1.0",
+  "verified_by_user": false,
+  "last_updated": "2026-12-19",
+  "sources": {
+    "guideline_file": "00. Pedoman Kampus/Pedoman_Skripsi_Kampus.pdf",
+    "guideline_citation": "[Nama Peraturan / Pedoman Tugas Akhir, Tahun]",
+    "guideline_url": "",
+    "thesis_template_docx": "",
+    "thesis_template_latex_dir": "",
+    "form_templates": {
+      "lembar_konsultasi": "",
+      "lembar_pengesahan": "",
+      "persetujuan_sempro": ""
+    },
+    "senior_reference_pdfs": [],
+    "ppt_template_path": "",
+    "canva_design_url": ""
+  },
+  "institution": {
+    "nama_universitas": "[Nama Universitas / Politeknik / Institut]",
+    "fakultas": "[Nama Fakultas / Jurusan]",
+    "program_studi": "[Nama Program Studi]",
+    "jenjang": "S1",
+    "gelar_sebutan": "Sarjana",
+    "kota_kampus": "[Kota]",
+    "bahasa_utama": "id",
+    "logo_path": "",
+    "logo_color_mode": "original",
+    "kop_surat_lines": [
+      "[NAMA KEMENTERIAN / YAYASAN]",
+      "[NAMA UNIVERSITAS]",
+      "[NAMA FAKULTAS]",
+      "[NAMA PROGRAM STUDI]",
+      "[KOTA]"
+    ],
+    "student_id_label": "NIM",
+    "primary_color_hex": "#1B365D",
+    "secondary_color_hex": "#C59B27",
+    "footer_tagline": ""
+  },
+  "document_geometry": {
+    "paper_size": "A4",
+    "margins_cm": {
+      "top": 3.0,
+      "bottom": 3.0,
+      "left": 4.0,
+      "right": 3.0
+    },
+    "chapter_first_page_top_margin_cm": 3.0,
+    "duplex_mirror_margins": false,
+    "font_family": "Times New Roman",
+    "font_size_body_pt": 12.0,
+    "font_size_table_pt": 10.0,
+    "font_size_footnote_pt": 9.0,
+    "line_spacing_body": 1.5,
+    "line_spacing_abstract": 1.0,
+    "line_spacing_bibliography": 1.0,
+    "line_spacing_table": 1.0,
+    "first_line_indent_cm": 1.25,
+    "space_before_paragraph_pt": 0.0,
+    "space_after_paragraph_pt": 0.0,
+    "alignment_body": "justify"
+  },
+  "numbering_and_headings": {
+    "chapter_label_prefix": "BAB",
+    "chapter_numeral_style": "ROMAN",
+    "chapter_title_position": "below_label",
+    "chapter_alignment": "center",
+    "chapter_all_caps": true,
+    "subchapter_scheme": "decimal_nested",
+    "subchapter_examples": "BAB I -> 1.1 -> 1.1.1 -> 1.1.1.1 (alt: alpha_numeral = A. -> 1. -> a. -> 1))",
+    "heading_max_depth": 4,
+    "table_caption_position": "above",
+    "table_number_scheme": "chapter_dot_seq",
+    "figure_caption_position": "below",
+    "figure_number_scheme": "chapter_dot_seq",
+    "equation_number_scheme": "chapter_dot_seq_right"
+  },
+  "page_numbering": {
+    "cover_numbered": false,
+    "frontmatter_style": "lower_roman",
+    "frontmatter_position": "bottom_center",
+    "body_style": "arabic",
+    "body_position": "top_right",
+    "chapter_first_page_position": "bottom_center",
+    "appendices_continue_arabic": true
+  },
+  "structure_and_limits": {
+    "frontmatter_proposal": [
+      "cover",
+      "persetujuan_proposal",
+      "daftar_isi",
+      "daftar_tabel",
+      "daftar_gambar",
+      "daftar_lampiran"
+    ],
+    "frontmatter_thesis": [
+      "cover",
+      "pengesahan",
+      "pernyataan_keaslian",
+      "abstrak_id",
+      "abstract_en",
+      "kata_pengantar",
+      "daftar_isi",
+      "daftar_tabel",
+      "daftar_gambar",
+      "daftar_singkatan",
+      "daftar_lampiran"
+    ],
+    "chapters_proposal": [
+      { "num": 1, "title": "PENDAHULUAN" },
+      { "num": 2, "title": "TINJAUAN PUSTAKA" },
+      { "num": 3, "title": "METODE PENELITIAN" }
+    ],
+    "chapters_thesis": [
+      { "num": 1, "title": "PENDAHULUAN" },
+      { "num": 2, "title": "TINJAUAN PUSTAKA" },
+      { "num": 3, "title": "METODE PENELITIAN" },
+      { "num": 4, "title": "HASIL DAN PEMBAHASAN" },
+      { "num": 5, "title": "PENUTUP" }
+    ],
+    "include_cv_lampiran": false,
+    "abstract_max_words": 250,
+    "abstract_keywords_min": 3,
+    "abstract_keywords_max": 5,
+    "abstract_min_paragraphs": 1,
+    "abstract_max_paragraphs": 1,
+    "min_references_count": 15,
+    "min_recent_journal_years": 5,
+    "min_recent_journal_pct": 0,
+    "max_similarity_pct": 20,
+    "similarity_tool": "Turnitin",
+    "min_proposal_consultations": 3,
+    "min_thesis_consultations": 8
+  },
+  "citation_and_language": {
+    "citation_style": "APA 7th",
+    "csl_url": "http://www.zotero.org/styles/apa",
+    "citation_mode": "author_date",
+    "et_al_language": "id",
+    "et_al_token": "dkk.",
+    "bibliography_heading": "DAFTAR PUSTAKA",
+    "bibliography_hanging_indent_cm": 1.27,
+    "bibliography_sort": "alphabetical",
+    "perspective_rule": "impersonal_no_first_person",
+    "perspective_notes": "Allowed: penulis/peneliti (check campus rule if 'penulis' vs passive only).",
+    "banned_pronouns": ["saya", "aku", "kami", "kita", "anda", "kamu"],
+    "italicize_foreign_terms": true,
+    "enforce_puebi_eyd_v": true,
+    "signature_tte_enabled": false,
+    "tte_label_text": "Ditandatangani secara elektronik",
+    "meterai_position": "left_of_tte"
+  },
+  "administrative_forms": {
+    "enabled": true,
+    "konsultasi_format": "standalone_table",
+    "konsultasi_use_outer_frame": false,
+    "konsultasi_prose_style": "narrative_paragraph",
+    "pengesahan_signatories": [
+      { "role": "Dosen Pembimbing I", "name": "[Nama Pembimbing I]", "id_label": "NIP/NIDN", "id_value": "[NIP/NIDN]" },
+      { "role": "Dosen Pembimbing II", "name": "[Nama Pembimbing II]", "id_label": "NIP/NIDN", "id_value": "[NIP/NIDN]" },
+      { "role": "Ketua Program Studi", "name": "[Nama Kaprodi]", "id_label": "NIP/NIDN", "id_value": "[NIP/NIDN]" }
+    ],
+    "pengesahan_layout": "two_column_plus_center"
+  },
+  "sempro_and_presentation": {
+    "sempro_duration_minutes": 10,
+    "sempro_core_slides": 12,
+    "sempro_backup_slides": 5,
+    "include_program_core_bonus_qa": false,
+    "ppt_design_mode": "university_clean",
+    "custom_ppt_reference": "",
+    "canva_design_url": ""
+  },
+  "unverified_assumptions": [
+    "List any campus rule that was not explicit in the PDF/template and fell back to Indonesian academic default so the student can verify with their advisor or faculty admin."
+  ]
+}
