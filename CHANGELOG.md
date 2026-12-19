@@ -1,5 +1,7 @@
 # Changelog (`agy-skripsi-gent`)
 
+* **`v1.0.1` (`2026-12-19`):** Added explicit **6 adaptive entry tracks (including Post-Proposal Fast-Track)** in `AGENTS.md`, `thesis-autopilot`, and `BEGINNER_GUIDE.md` so students who already passed Sempro can drop `Proposal.docx` and skip Phases 1A-5 immediately (auto-extracting campus formatting, RQs, and writing voice).
+
 ## `v1.0.0` (2026-12-19) - First Production Universal Release
 - **Brand & Open Repository:** Renamed and published cleanly as **`agy-skripsi-gent`** (openly documenting its lineage from `agy-skripsi-stun` and `researched-e2e`, with zero disguised branding).
 - **Bilingual From Day One (`id` & `en`):** Bundled both `humanizer-indonesia` (MIT) and `humanizer-english` (MIT), bilingual `audit_manuscript.py`, bilingual `build_thesis_docx.py`, bilingual `build_form_docx.py`, and bilingual `verify_thesis_docx.py`.

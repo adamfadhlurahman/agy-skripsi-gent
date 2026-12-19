@@ -12,6 +12,19 @@ Kamu **tidak perlu** bisa ngoding, terminal, Git, atau LaTeX untuk memakai kit i
    - English:
      > *"Hi, I am a [Degree] student at [University / Program]. My thesis guidelines are inside `00. Pedoman Kampus/`. Please check my setup and guide me step by step from start to finish."*
 
+## Pilih Titik Mulaimu (Tinggal Copy-Paste ke Chat!)
+
+Kamu **tidak harus mulai dari nol**. Agent otomatis mendeteksi posisi skripsimu dan melewati fase yang sudah beres:
+
+* **Kalau baru mulai dari nol (belum ada judul):**
+  > *"Halo, aku mahasiswa [Universitas / Prodi / Jenjang]. Aku belum punya ide sama sekali. Pandu aku dari awal sampai selesai dan cek kesiapan laptopku dulu ya."*
+* **Kalau sudah punya Proposal Bab I-III & mau siap-siap Sempro:**
+  > *"Halo, proposal Bab I-III ku sudah ada di folder `03. Drafts/` (atau file `.docx` ini). Tolong baca, cek kesiapan Sempro-ku, lalu buatkan Sempro Defense Studio dan slide paparannya."*
+* **Kalau sudah pasca Sempro / tinggal lanjut Bab IV-V (paling umum!):**
+  > *"Halo, aku sudah lulus Sempro. Ini file Proposal Bab I-III ku, catatan revisi penguji (kalau ada), dan data mentahku di `02. Data & Analysis/`. Tolong baca otomatis format kampus dari proposal ini, skip fase awal, dan bantu olah data sampai Bab IV-V, skripsi lengkap, dan slide sidang."*
+* **Bahasa Inggris (English):**
+  > *"Hi, I have already passed my proposal seminar. Please inspect my approved `Proposal.docx` to auto-detect formatting and voice, skip Phases 1-5, and help me complete data analysis, Chapters IV-V, final thesis formatting, and defense slides."*
+
 ## Apa yang Sebaiknya Kamu Taruh di `00. Pedoman Kampus/`?
 - **PDF Pedoman Tugas Akhir / Skripsi** kampusmu (jika punya).
 - **Template Word (`.docx`)** atau folder **LaTeX (`.tex/.cls/.bst`)** kampusmu (opsional; kalau tidak punya, kit akan buat dari nol sesuai aturan).

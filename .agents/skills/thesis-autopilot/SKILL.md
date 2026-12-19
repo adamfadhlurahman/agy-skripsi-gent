@@ -18,9 +18,21 @@ Before drafting a single paragraph or generating any `.docx` / `.tex` / `.pptx`:
    - If the user has NO guideline PDF, search official public guidelines via `search_web` if available; otherwise apply clean academic defaults and list every fallback under `unverified_assumptions`.
    - Save `00. Pedoman Kampus/university_profile.json` and `thesis_config.json`, show a compact summary table + `unverified_assumptions`, and ask the user to confirm before proceeding.
 
-## Adaptive Entry Points (Skip Completed Steps)
+## Adaptive Entry Points (6 Fast-Track Scenarios)
 
-After Phase 0A + Phase 0B (`python scripts/setup_check.py`):
+Never force a student who already passed Sempro to redo ideation or repeat rules already visible in their existing `.docx`! After Phase 0B (`python scripts/setup_check.py`):
+
+- **A. From Zero ("dari nol"):** Start at `Phase 1A` (`research-ideation` -> 3-5 topics).
+- **B. Rough Idea / Approved Title:** Start at `Phase 1B` (`gap-to-topic`) or `Phase 2`.
+- **C. Existing Blueprint / Outline:** Start at `Phase 4` (align) -> `Phase 5`.
+- **D. Proposal Ready, Facing Sempro:** Read existing Bab I-III directly -> `Phase 5B` (12+5 slides) and `Phase 5C` (`Sempro_Defense_Studio.html` + optional private examiner profiling).
+- **E. Post-Proposal (Bab I-III Already Approved, Most Common!):**
+  1. Ask the student to drop their `Proposal.docx`/`.pdf`, optional Sempro revision notes, and raw data/interview transcripts.
+  2. Auto-inspect `Proposal.docx` (`inspect_docx_template.py`) to pre-fill `university_profile.json` (margins, font, spacing, heading style) AND extract title, RQs, method, citations, and writing voice sample automatically! Only ask the student for missing items (e.g., Turnitin limit, Bab IV-V naming, final approval page signatories).
+  3. Skip `Phase 1A-5` cleanly, tick them off in `PROJECT_STATUS.md`, and jump straight into **`Phase 6`** (analysis, 300 DPI charts, Chapters IV-V, Abstract(s)) -> **`Phase 7`** (complete Thesis `.docx`/`.tex`) -> **`Phase 7B`** (Final Defense slides).
+- **F. Complete Draft Ready (Polish & Format):** Jump straight to **`Phase 7`** (audit prose/citations/anti-AI, build & verify final `.docx`/`.tex`, build defense slides).
+
+## Stage-by-Stage Reference
 - **Phase 1A ("From Minus"):** No idea yet -> `research-ideation` -> 3-5 feasible topics.
 - **Phase 1B (Gap Test):** Rough idea -> `gap-to-topic` (3-gate check) -> lock 1 title & method archetype.
 - **Phase 2 (Literature & CSL Citations):** `search_papers.py` (OpenAlex/CrossRef + OA PDFs) + `literature-triage-matrix` + `build_zotero_map.py` (Zotero API / Mendeley / EndNote / JabRef `.bib`/`.ris`). Respect `citation_and_language.csl_url` (APA 7th, IEEE, Harvard, Vancouver, Chicago, OSCOLA).
@@ -36,4 +48,4 @@ After Phase 0A + Phase 0B (`python scripts/setup_check.py`):
 ## Non-Negotiables
 - Never overwrite a manually edited `.docx`, `.tex`, or `.pptx` (`output_guard.py` exit `2`): stop and ask the user first.
 - Never fabricate citations, statistics, interview quotes, or university rules.
-- Keep zero em-dashes (`—`) in prose, headings, UI, and forms.
+- Keep zero em-dashes (U+2014) in prose, headings, UI, and forms.

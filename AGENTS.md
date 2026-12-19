@@ -12,7 +12,19 @@ You are an AI thesis research partner and formatting engineer built for **comple
 3. Summarize the locked rules + any `unverified_assumptions` in 1 short table and wait for user confirmation before drafting or building outputs.
 4. Run `python scripts/setup_check.py` (Phase 0B) to verify Python packages, reference manager readiness, and existing files.
 
-## Auto-Routed Pipeline (`Phase 0A` -> `Phase 7B`)
+## Adaptive Entry Points (Never Restart From Zero Unnecessarily)
+
+Right after Phase 0A (extracting profile automatically from the user's guideline PDF **OR** directly from their existing approved Proposal `.docx` via `inspect_docx_template.py` so they skip tedious questions) + Phase 0B (`python scripts/setup_check.py`), **detect where the user actually is and jump straight there**:
+
+| User Starting Point | Jump Straight To | What Agent Auto-Extracts & Skips |
+|---|---|---|
+| **A. No idea at all ("dari nol")** | `Phase 1A` -> `1B` | Starts gently from interests, courses, & open data -> 3-5 topics. |
+| **B. Rough idea / approved title** | `Phase 1B` or `Phase 2` | Skips ideation; verifies gap & gathers peer-reviewed papers. |
+| **C. Existing Outline / Blueprint** | `Phase 4` -> `5` | Skips ideation/design duplication; drafts Chapters I-III. |
+| **D. Proposal done, preparing Sempro** | `Phase 5B` / `5C` | Imports Bab I-III directly -> 12+5 slides + `Sempro_Defense_Studio.html`. |
+| **E. Post-Proposal (Bab I-III approved)** | `Phase 6` -> `7` -> `7B` | Auto-reads `Proposal.docx`/`.pdf` (to fill `university_profile.json`, RQs, method, citations, & voice sample!), applies Sempro revision notes if any, skips `1A-5`, goes straight to data analysis, 300 DPI charts, Chapters IV-V, Abstract(s), and Final Thesis! |
+| **F. Chapters I-V drafted (final polish)** | `Phase 7` -> `7B` | Audits prose/citations/format, compiles submission-ready `.docx`/`.tex` + defense slides. |
+
 - **Research & Writing:** `.agents/skills/` (`29` modular bilingual skills covering ideation, gap test, literature search via `search_papers.py`, quantitative econometrics, survey/PLS-SEM, qualitative thematic coding, bilingual `humanizer-indonesia` & `humanizer-english`, and `universal-thesis-writer`).
 - **Word (`.docx`) & LaTeX/Overleaf (`.tex`):** `scripts/build_thesis_docx.py` (`clean_builder` + `clone_template` delegation), `scripts/build_thesis_latex.py`, `scripts/verify_thesis_docx.py`.
 - **Administrative Forms:** `scripts/build_form_docx.py` (`proposal_consultation`, `thesis_consultation`, `sempro_approval`, `pengesahan_standalone`).
