@@ -1,0 +1,78 @@
+{
+  "language": "id",
+  "build_mode": "auto",
+  "mahasiswa": {
+    "nama": "[Nama Lengkap Mahasiswa]",
+    "nim": "[NIM / NPM / NRP]",
+    "jenjang_gelar": "Sarjana",
+    "prodi": "[Nama Program Studi]",
+    "fakultas": "[Nama Fakultas]",
+    "kampus": "[Nama Universitas / Politeknik / Institut]",
+    "kota_kampus": "[Kota]",
+    "tahun_lulus": "2027"
+  },
+  "pembimbing": {
+    "ketua_prodi": "[Nama Ketua Prodi]",
+    "nip_kaprodi": "[NIP / NIDN Kaprodi]",
+    "dosen_pembimbing": "[Nama Pembimbing I]",
+    "nip_pembimbing": "[NIP / NIDN Pembimbing I]",
+    "dosen_pembimbing_2": "",
+    "nip_pembimbing_2": ""
+  },
+  "skripsi": {
+    "archetype": "quantitative_causal",
+    "judul": "[JUDUL SKRIPSI / TUGAS AKHIR / TESIS]",
+    "kata_kunci": "[kata kunci 1, kata kunci 2, kata kunci 3]",
+    "keywords_en": "[keyword 1, keyword 2, keyword 3]",
+    "abstrak_file": "03. Drafts/Abstrak_ID.md",
+    "abstract_en_file": "03. Drafts/Abstract_EN.md",
+    "kata_pengantar_items": [
+      "1. [Nama Pembimbing I] selaku Dosen Pembimbing atas arahan dan bimbingan selama penyusunan karya tulis ini.",
+      "2. [Nama Ketua Prodi] selaku Ketua Program Studi atas dukungan akademik.",
+      "3. Keluarga dan rekan-rekan yang telah memberikan dukungan moral dan doa."
+    ]
+  },
+  "zotero": {
+    "provider": "none",
+    "user_id": "0",
+    "collection_key": "",
+    "locale": "id-ID",
+    "style": "http://www.zotero.org/styles/apa",
+    "map_file": "03. Drafts/zotero_map.json",
+    "citation_specs_file": "03. Drafts/citation_specs.json"
+  },
+  "paths": {
+    "template_docx": "",
+    "template_latex_dir": "",
+    "output_proposal_docx": "04. Output DOCX/Proposal_Thesis.docx",
+    "output_skripsi_docx": "04. Output DOCX/Complete_Thesis.docx",
+    "output_proposal_pptx": "06. Output PPTX/Proposal_Presentation.pptx",
+    "output_skripsi_pptx": "06. Output PPTX/Defense_Presentation.pptx",
+    "references_md": "03. Drafts/References.md",
+    "chapters": [
+      {"num": 1, "title": "PENDAHULUAN", "md": "03. Drafts/Bab I - Pendahuluan.md"},
+      {"num": 2, "title": "TINJAUAN PUSTAKA", "md": "03. Drafts/Bab II - Tinjauan Pustaka.md"},
+      {"num": 3, "title": "METODE PENELITIAN", "md": "03. Drafts/Bab III - Metode Penelitian.md"},
+      {"num": 4, "title": "HASIL DAN PEMBAHASAN", "md": "03. Drafts/Bab IV - Hasil dan Pembahasan.md"},
+      {"num": 5, "title": "PENUTUP", "md": "03. Drafts/Bab V - Penutup.md"}
+    ],
+    "figures": {}
+  },
+  "presentation": {
+    "design_mode": "university_clean",
+    "custom_reference_path": "",
+    "canva_design_url": "",
+    "campus_logo": "",
+    "footer_tagline": "",
+    "include_illustrations": true,
+    "include_backup_slides": true,
+    "font_head": "Calibri",
+    "font_body": "Calibri"
+  },
+  "integrations": {
+    "obsidian_vault_path": "",
+    "notion": {
+      "enabled": false
+    }
+  }
+}

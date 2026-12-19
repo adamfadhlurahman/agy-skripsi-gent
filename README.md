@@ -1,104 +1,111 @@
-# AGY Skripsi Universal Starter Kit
+# agy-skripsi-gent
 
-> **Status: `v0.1.0-alpha` (Architecture Blueprint & Phase 0 Intake Schema).**  
-> Openly derived from the workflow architecture of [`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun) and the multi-template engine of [`researched-e2e`](https://github.com/adamfadhlurahman/researched-e2e), redesigned from the ground up so **students from any university and any study program** can use it without institution lock-in.  
-> *Core scripts and bundled skills are scheduled for the `v1.0.0` port pass. No fake stubs or disguised branding.*
+**Universal end-to-end AI thesis starter kit for ANY university (`D3`, `D4`, `S1`, `S2`) in `Bahasa Indonesia` & `English`.**
 
-An end-to-end AI agent starter kit designed for **complete beginners with zero coding or AI-agent experience** to finish an undergraduate/applied-bachelor/master's thesis (**Skripsi / Tugas Akhir / Tesis**) from zero idea all the way to **Proposal (`.docx`/`.tex`)**, **Administrative Forms**, **Sempro Defense Studio (offline interactive HTML)**, **Editable Presentations (`.pptx`/Canva)**, and **Final Thesis (`.docx`/`.tex`)** tailored strictly to **each student's own university guidelines**.
+Openly built from the battle-tested thesis workflow of [`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun) and the multi-template Word + LaTeX engine of [`researched-e2e`](https://github.com/adamfadhlurahman/researched-e2e), **completely de-branded from any single institution** so students from UI, UGM, ITB, IPB, Unair, Undip, ITS, Brawijaya, Unpad, UIN, Telkom, Binus, PKN STAN, regional PTS, and international universities can run the entire journey from **zero idea** to **submission-ready `.docx` / Overleaf LaTeX**, **administrative forms**, **offline `Sempro_Defense_Studio.html`**, and **editable `.pptx`/Canva defense slides**.
 
 ---
 
-## Why a Separate Universal Edition?
+## Quick Start for Complete Beginners (Zero Coding Required)
 
-[`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun) is tightly calibrated to one institution's regulations (`PER-9`/`PER-4`, fixed 7.5 cm chapter top margin, fixed APA 7th, fixed STUN forms, and STUN-specific examiner context). While that makes it plug-and-play for one campus, students from other universities (UI, UGM, ITB, IPB, Unair, Undip, ITS, Brawijaya, Unpad, UIN, Telkom, Binus, regional PTS, and D3/D4/S1/S2 programs) need different rules:
+> Read [`docs/BEGINNER_GUIDE.md`](./docs/BEGINNER_GUIDE.md) for a plain-language walkthrough.
 
-* **Different formatting laws:** `4-3-3-3` vs `4-4-3-3` vs `3-3-3-3` cm margins, duplex mirror margins, `Times New Roman 12` vs `Arial 11`, `1.5` vs `2.0` spacing, and chapter top margins.
-* **Different heading hierarchies:** Nested decimal (`1.1`, `1.1.1`) vs alpha-numeric (`A.`, `1.`, `a.`, `1)`).
-* **Different citation standards:** `APA 7th`, `APA 6th`, `IEEE`, `Harvard`, `Vancouver`, `Chicago Footnote`, or `OSCOLA` (law).
-* **Different administrative forms:** 1 vs 2 advisors, `NIP` vs `NIDN`/`NIDK`/`NUPTK`, wet signature vs electronic signature (TTE), color vs monochrome campus logo.
-* **Different output engines:** Microsoft Word (`.docx`) for most economics/social/humanities programs, and **LaTeX / Overleaf** (`.tex/.cls/.bst`) for STEM/engineering/CS faculties.
+1. **Install an AI agent on your laptop:** **Antigravity (AGY)**, **Claude Code**, **OpenAI Codex CLI/App**, **Cursor**, or **Gemini CLI**. *(Pro plan recommended so long literature & analysis sessions do not hit rate limits.)*
+2. **Download or Clone this repository:**
+   ```powershell
+   git clone https://github.com/adamfadhlurahman/agy-skripsi-gent.git
+   ```
+   *(Or click **Code -> Download ZIP** and extract it, e.g. `D:\My_Thesis\`.)*
+3. *(Optional)* Drop your campus **guideline PDF**, blank **`.docx` / LaTeX `.tex/.cls/.bst` template**, **logo**, or **1 senior thesis PDF** inside `00. Pedoman Kampus/`, and 1-2 of your own past essays inside `05. Voice Reference/`.
+4. **Open the folder in your AI agent and talk normally:**
+   * **Bahasa Indonesia:** *"Halo, aku mahasiswa [Nama Universitas / Prodi / Jenjang]. Pandu aku dari nol sampai skripsi selesai dan cek kesiapan laptopku dulu ya."*
+   * **English:** *"Hi, I am a [Degree] student at [University / Program]. Please check my laptop setup and guide me step by step from Phase 0A through final thesis submission."*
 
-`agy-skripsi-universal` solves this with a mandatory **Phase 0A University Intake Contract** ([`docs/PHASE_0_INTAKE_CHECKLIST.md`](./docs/PHASE_0_INTAKE_CHECKLIST.md)) compiled into `00. Pedoman Kampus/university_profile.json` ([`university_profile.example.json`](./university_profile.example.json)). Your AI agent reads your campus rules first, flags every unverified assumption explicitly, and never hallucinates formatting requirements.
+*(Manual setup option if preferred: `powershell -ExecutionPolicy Bypass -File scripts/setup.ps1` on Windows, or `bash scripts/setup.sh` on macOS/Linux.)*
 
 ---
 
-## Planned End-to-End Workflow (`v1.0.0`)
+## What Makes `agy-skripsi-gent` Universal (Zero Hallucination)
 
-Every student can jump straight into whichever stage they are currently at. Your AI agent scans existing files and skips completed steps automatically:
+Every campus differs. Before writing a single paragraph or generating a file, **Phase 0A** locks your exact rules inside `00. Pedoman Kampus/university_profile.json` ([`university_profile.example.json`](./university_profile.example.json)) using [`docs/PHASE_0_INTAKE_CHECKLIST.md`](./docs/PHASE_0_INTAKE_CHECKLIST.md):
 
-| Phase | What Happens | Can Start Directly Here? |
+* **Margins & Geometry:** `A4`, `Letter`, `B5`, `Quarto`; any margin combo (`4-3-3-3`, `4-4-3-3`, `3-3-3-3`); custom chapter first-page top margin; optional duplex **mirror margins**.
+* **Heading Hierarchies:** Supports both **`decimal_nested`** (`1.1` -> `1.1.1` -> `1.1.1.1`) and **`alpha_numeral`** (`A.` -> `1.` -> `a.` -> `1)`), Roman or Arabic chapters, inline or two-line titles.
+* **Bilingual Parity (`id` & `en`):** Indonesian (`humanizer-indonesia`, EYD V, zero `saya/aku/kami/kita/anda`) and English (`humanizer-english`, crisp scholarly register, AI-cliché audit).
+* **Flexible CSL Citation Bridge:** Zotero Desktop Local API, Mendeley, EndNote, JabRef, Paperpile (`.bib`, `.ris`, CSL-JSON) with configurable `csl_url` for **`APA 7th`, `APA 6th`, `IEEE`, `Harvard`, `Vancouver`, `Chicago`, and `OSCOLA`**.
+* **Word (`.docx`) + LaTeX / Overleaf (`.tex`):**
+  * **`clean_builder`:** Generates a submission-ready `.docx` from scratch strictly matching `university_profile.json` (TTE gray label + left-side e-meterai slot, hanging-indent References, `tblHeader`/`cantSplit` booktabs tables, locked Word author metadata).
+  * **`clone_template`:** Automatically delegates to `inspect_docx_template.py` + `build_paper_docx.py` when you drop your own campus `.docx` template.
+  * **LaTeX / Overleaf:** `build_thesis_latex.py` inspects `.tex/.cls/.bst` university bundles and outputs clean `.tex`, `references.bib`, and an upload-ready Overleaf `.zip` (plus local PDF compile when TeX is installed).
+* **Transparent `unverified_assumptions`:** Anything missing or ambiguous in your campus PDF is explicitly listed for you to confirm with your advisor or faculty admin.
+
+---
+
+## Complete Workflow (`Phase 0A` -> `Phase 7B`)
+
+| Phase | What Happens | Start Directly Here? |
 |---|---|---|
-| **Phase 0A (University Intake)** | Collects campus guideline PDF/URL, optional `.docx`/`.tex` template, logo, form examples, and senior thesis PDF -> locks `university_profile.json` + lists any `unverified_assumptions` for user confirmation. | Always runs first |
-| **Phase 0B (Laptop Readiness)** | Automatic Python, Zotero/Mendeley/`.bib`, and existing-draft readiness check (`setup_check.py`). | Auto-runs right after 0A |
-| **Phase 1A ("From Minus")** | No topic yet? Explores favorite courses, internship/org experience, and feasible open datasets -> 3 to 5 viable topics. | Yes (no idea yet) |
-| **Phase 1B (Gap Testing)** | Tests top 1 to 2 candidate titles across 3 gates (open gap, contribution, feasibility) and locks 1 Title + Method Archetype. | Yes (rough idea) |
-| **Phase 2 (Literature & Citations)** | Finds peer-reviewed papers via OpenAlex/CrossRef (`search_papers.py`), builds a Literature Matrix, and syncs **Zotero, Mendeley, EndNote, or `.bib`/`.ris`**. | Yes (approved title) |
-| **Phase 3 (Voice Calibration)** | Learns your natural writing cadence from 1 to 2 prior essays (`05. Voice Reference/`) in **Bahasa Indonesia or English**. | Auto-runs before drafting |
-| **Phase 4 (Research Blueprint)** | Locks Research Questions, Operational Definitions / Informant Protocol, Data Map, and Subchapter Outline. | Yes (existing outline) |
-| **Phase 5 (Proposal Draft & Forms)** | Drafts Chapters I to III, runs campus-specific formatting + anti-AI + n-gram checks, builds `Proposal.docx` (or Overleaf `.tex` ZIP) in **clone mode** or **clean build mode**, plus tailored Consultation Form. | Yes (existing Blueprint) |
-| **Phase 5B *(Optional)* (Proposal Slides)** | Editable `.pptx` or direct **Canva link** using **12 core + 5 backup Q&A slides** across 3 tracks: `university_clean` (your campus colors/logo), `custom_adapted` (clone any `.pptx`/PDF), or `canva_link`. | After Proposal |
-| **Phase 5C *(Sempro-Ready)*** | Pre-Sempro **Golden Thread & Readiness Audit** supporting **all methods** (quantitative causal, survey/PLS-SEM, qualitative, mixed methods, simulation, system design, normative legal), zero-hallucination Q&A bank, optional private local *Dosen Pembahas* research (gitignored), and offline anti-slop **`Sempro_Defense_Studio.html`** (Mock-Sidang timer, Citation Proof Vault, 30s glossary, Revision Tracker, `@media print` PDF). | Before Sempro |
-| **Phase 6 (Analysis & Chapters IV to V)** | Runs empirical/qualitative/design analysis in `02. Data & Analysis/`, exports 300 DPI figures, and drafts Chapters IV to V + Abstract(s) matching campus word limit. | Yes (post-Sempro) |
-| **Phase 7 (Final Thesis `.docx`/`.tex`)** | Compiles submission-ready Thesis from Cover through Appendices with campus-exact front matter, auto-updating Word/LaTeX fields, metadata locked to student name, and SHA-256 anti-overwrite guard (`output_guard.py`). | Yes (existing Chapters I to V) |
-| **Phase 7B *(Optional)* (Defense Slides)** | Final defense `.pptx` or Canva deck with Chapters I to V findings, robustness verdicts, policy/system recommendations, Speaker Notes, and visual PNG QA. | Before Sidang Akhir |
+| **Phase 0A** | Campus guideline intake -> locks `00. Pedoman Kampus/university_profile.json` + confirms `unverified_assumptions`. | Always runs first |
+| **Phase 0B** | Automatic laptop readiness check (`scripts/setup_check.py`). | Auto-runs right after 0A |
+| **Phase 1A** | Topic discovery ("from minus") -> 3 to 5 feasible thesis topics. | Yes (no idea yet) |
+| **Phase 1B** | 3-gate gap test -> locks 1 Title + Method Archetype. | Yes (rough idea) |
+| **Phase 2** | OpenAlex/CrossRef search (`search_papers.py`), Literature Matrix, and Zotero/Mendeley/EndNote/BibTeX sync. | Yes (approved title) |
+| **Phase 3** | Voice calibration from `05. Voice Reference/` (`id` or `en`). | Auto-runs before drafting |
+| **Phase 4** | Research Blueprint (RQs, variables/informant protocol, data map, outline). | Yes (existing outline) |
+| **Phase 5** | Proposal Chapters I-III, bilingual audit (`audit_manuscript.py`), `Proposal_Thesis.docx` (or LaTeX/Overleaf), and standalone forms (`build_form_docx.py`). | Yes (existing Blueprint) |
+| **Phase 5B *(Optional)*** | Editable **12 core + 5 backup Q&A Proposal slides** across 3 tracks (`university_clean`, `custom_adapted`, `canva_link`). | After Proposal |
+| **Phase 5C *(Sempro-Ready)*** | Pre-Sempro 12-check Golden Thread audit (`audit_sempro_readiness.py`), anonymized 90-pattern Q&A bank (`72` core + `18` optional bonus), private local examiner background profiling (gitignored), and offline **`Sempro_Defense_Studio.html`** (Mock-Sidang timer, Citation Proof Vault, 30s glossary, Revision Tracker, `@media print` PDF). | Before Sempro |
+| **Phase 6** | Quantitative econometrics, PLS-SEM/survey, qualitative coding, or simulation + 300 DPI figures + Chapters IV-V + Abstract(s). | Yes (post-Sempro) |
+| **Phase 7** | Final Thesis (`.docx` or LaTeX/Overleaf) with XML/metadata verification (`verify_thesis_docx.py`) and SHA-256 overwrite protection (`output_guard.py`). | Yes (existing Chapters I-V) |
+| **Phase 7B *(Optional)*** | Final Defense `.pptx` or Canva deck with Chapters I-V findings, robustness verdicts, Speaker Notes, and PNG visual QA. | Before Final Defense |
 
 ---
 
-## Planned Folder Layout (`v1.0.0`)
+## Included Assets (`29` Skills · `27` Scripts)
 
-```text
-agy-skripsi-universal/
-├── 00. Pedoman Kampus/              # Campus guideline PDF, .docx/.tex template, logo, university_profile.json (gitignored)
-├── 01. Literature/                  # Journal PDFs, regulations, .bib/.ris exports
-├── 02. Data & Analysis/             # Datasets, Python/R/Stata/SEM/coding scripts, 300 DPI charts
-├── 03. Drafts/                      # Blueprint, Chapters I-V, Abstract, private dosen_pembahas_profile.json
-├── 04. Output DOCX/                 # Generated Proposal, Forms, & Complete Thesis (guarded by SHA-256)
-├── 05. Voice Reference/             # 1-2 past essays for author voice calibration (ID / EN)
-├── 06. Output PPTX/                 # Editable PPTX decks & offline Sempro_Defense_Studio.html
-├── .agents/                         # Rules & modular MIT/Apache-2.0/CC0 research/writing/defense skills
-├── docs/                            # PHASE_0_INTAKE_CHECKLIST.md, ARCHITECTURE_BLUEPRINT.md (+ BEGINNER_GUIDE.md in v1.0.0)
-├── scripts/                         # Generalized builders, template inspectors, auditors, & Sempro Studio (v0.2.0-v1.0.0)
-└── university_profile.example.json  # Complete campus specification contract (zero guesswork)
-```
+* **`.agents/skills/` (`29` modular skills):**
+  * **Thesis & Multi-Template:** `thesis-autopilot`, `universal-thesis-writer`, `thesis-template-adapter`, `sempro-defense-prep`, `thesis-pptx-builder`, `canva-thesis-studio`
+  * **Bilingual Humanizers:** `humanizer-indonesia` (`MIT`), `humanizer-english` (`MIT`)
+  * **Research & Review:** `gap-to-topic`, `research-ideation`, `research-design-helper`, `lit-review-assistant`, `literature-review`, `literature-triage-matrix`, `paper-summarize`, `paper-review`, `scientific-writing`, `research-hub`, `notion-research-sync`
+  * **Methods & Visualization:** `working-with-data`, `statistical-analysis`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `survey-sem-psychometrics`, `qualitative-research`, `econ-visualization`, `scientific-visualization`
+* **`scripts/` (`27` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
 
 ---
 
 ## Universal AI Agent Compatibility
 
-Designed to work identically in **Antigravity (AGY)**, **Claude Code**, **OpenAI Codex CLI/App**, **Cursor**, **Gemini CLI**, and **ChatGPT Web (Code Sandbox)** once `v1.0.0` ships. Complete beginners only need to chat naturally in Bahasa Indonesia or English without memorizing terminal commands or `/slash` skills.
+| AI Agent | Auto-Loaded Entry File |
+|---|---|
+| **Antigravity (AGY)** | `AGENTS.md`, `GEMINI.md`, `.agents/rules/thesis-guard.md` |
+| **Claude Code** | `CLAUDE.md` -> `@AGENTS.md` + `.agents/skills/` |
+| **OpenAI Codex CLI / App** | `AGENTS.md` + `.agents/skills/` |
+| **Cursor** | `AGENTS.md` + `.cursor/rules/thesis-guard.mdc` |
+| **Gemini CLI** | `GEMINI.md` + `AGENTS.md` + `.agents/skills/` |
 
 ---
 
-## What Is In This Repo Right Now (`v0.1.0-alpha`)
+## Non-Destructive Upgrades
 
-* [`university_profile.example.json`](./university_profile.example.json): Full machine-readable specification covering institution identity, document geometry, heading numbering (`decimal_nested` & `alpha_numeral`), page numbering, front matter, limits, citation style, forms, and Sempro/PPTX settings.
-* [`docs/PHASE_0_INTAKE_CHECKLIST.md`](./docs/PHASE_0_INTAKE_CHECKLIST.md): Mandatory anti-hallucination intake protocol and approval gate before drafting or building outputs.
-* [`docs/ARCHITECTURE_BLUEPRINT.md`](./docs/ARCHITECTURE_BLUEPRINT.md): Honest feasibility breakdown, reuse map from `agy-skripsi-stun` and `researched-e2e`, and step-by-step roadmap to `v1.0.0`.
-* [`LICENSE`](./LICENSE) (MIT) & [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) (open-source attribution plan).
-
----
-
-## Roadmap
-
-* **`v0.1.0-alpha` (Current):** Architecture blueprint, Phase 0A anti-hallucination intake checklist, and `university_profile.example.json` schema.
-* **`v0.2.0`:** Bundle de-branded universal skills (including `humanizer-english`, `qualitative-research`, `survey-sem-psychometrics`, and thesis `template-adapter`).
-* **`v0.3.0`:** Generalized `build_thesis_docx.py` (`clone_template` + `clean_builder`) & optional LaTeX/Overleaf support.
-* **`v0.4.0`:** Config-driven forms, campus-parameterized manuscript auditor, and de-branded `Sempro_Defense_Studio.html` (`Phase 5C`).
-* **`v0.5.0`:** Smoke tests across 3 distinct mock university profiles (APA decimal, IEEE/Harvard alpha-numeric, qualitative 2-advisor).
-* **`v1.0.0`:** Production starter kit release (`setup.ps1`, `setup.sh`, `update_kit.py`, `BEGINNER_GUIDE.md`), followed by a dedicated landing page.
+Update scripts, skills, and docs without overwriting `00. Pedoman Kampus/`, `01.` to `06.`, `thesis_config.json`, or `PROJECT_STATUS.md`:
+```powershell
+python scripts/update_kit.py
+```
 
 ---
 
-## Related Open Repositories (Kept Strictly Separate)
+## Changelog
 
-* [`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun): Campus-specific edition pre-configured for STUN regulations & Sempro patterns.
-* [`researched-e2e`](https://github.com/adamfadhlurahman/researched-e2e): Template-agnostic journal article, conference paper, and policy-brief kit (DOCX + LaTeX + peer-review rebuttal).
-* [`my-gang-2627`](https://github.com/adamfadhlurahman/my-gang-2627): Internship report & administrative forms starter kit.
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.0.0` (`2026-12-19`)**.
 
 ---
 
-## License & Integrity
+## License & Third-Party Attributions
 
-Original architecture, schemas, scripts, and documentation are released under the **MIT License** ([`LICENSE`](./LICENSE)). Planned third-party integrations use permissive `MIT`, `Apache-2.0`, or `CC0 1.0` licenses listed in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
+* Original universal architecture, `university_profile.example.json` schema, builders, auditors, and documentation by Adam Fadhlurahman (`@adamfadhlurahman`) are licensed under the **MIT License** ([`LICENSE`](./LICENSE)).
+* Every bundled third-party skill uses an explicit permissive license (**MIT**, **Apache License 2.0**, or **CC0 1.0 Universal**) with original copyright headers and `LICENSE` / `NOTICE` files preserved inside each directory. See [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
 
-*Academic Integrity Note:* This kit orchestrates research workflows, structure, citation verification scaffolding, and formatting. Students remain fully responsible for data authenticity, analytical rigor, originality checks, and compliance with their own university's academic integrity policies.
+## Related Separate Repositories
+
+* [`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun): Pre-configured edition dedicated to STUN regulations.
+* [`researched-e2e`](https://github.com/adamfadhlurahman/researched-e2e): Journal article, conference paper, and policy-brief edition.
+* [`my-gang-2627`](https://github.com/adamfadhlurahman/my-gang-2627): Internship report and administrative forms edition.

@@ -1,0 +1,7 @@
+---
+description: Universal thesis guardrails for agy-skripsi-gent
+globs: ["**/*"]
+alwaysApply: true
+---
+
+Read and follow `AGENTS.md` and `.agents/rules/thesis-guard.md` on every task: verify `00. Pedoman Kampus/university_profile.json` before drafting, enforce bilingual quality (`id`/`en`) with zero em-dashes and zero fabrication, keep private drafts out of Git, and stop for user confirmation whenever `scripts/output_guard.py` flags a manually edited output file.
