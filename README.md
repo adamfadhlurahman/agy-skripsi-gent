@@ -95,7 +95,7 @@ python scripts/update_kit.py
 
 ## Changelog
 
-Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.0.0` (`2026-12-19`)**.
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.1.0` (`2026-12-20`)** — *Examiner-Ready Slides (20 min + full References + Lampiran), Animated Sempro Studio v2 (`Simulasi Paparan` + 3D Flashcards), `>= 50` Core Q&A & 90/90 Complete Pattern Answers*.
 
 ---
 

@@ -1,5 +1,12 @@
 # Changelog (`agy-skripsi-gent`)
 
+## `v1.1.0` (2026-12-20) - Examiner-Ready Slides, 20-Min Default & Animated Sempro Studio v2 (`STUN v1.7.0` Parity)
+- **Examiner-Ready Slides (`slide-blueprints.md`, `canva-craft-playbook.md`, `verify_pptx.py`):** `20 menit` default presentation pace (timing inside Speaker Notes & Studio only — **zero visible footer timers**), zero cover meta pills or internal audit/AI jargon on slide faces, mandatory complete **Daftar Pustaka / References** (2–3 clean 2-column slides), and **`Lampiran / Appendix 1..N`** naming (never `"Backup"`). `verify_pptx.py` now warns automatically on footer timers and internal meta leaks.
+- **Redesigned `Sempro_Defense_Studio.html` v2.0 (`build_sempro_studio.py`):** Warm cream-espresso-orange animated editorial aesthetic (zero CDN, ambient orbs, scroll reveals, animated count-ups, SVG progress rings, sliding tab indicator, **3D Flashcards**, warm light/dark mode, `@media print` PDF).
+- **Dedicated `Simulasi Paparan (20')` Tab:** Synced 1-to-1 with `deck_slides` (projector preview, toggleable *Mode Hafal* oral script, per-slide SVG countdown + global `20:00` bar, keyboard shortcuts `←/→` & `Space`).
+- **Deeper Q&A Standard (`>= 50` core + `90/90` complete universalized answers):** Updated `sempro_pattern_bank.json` (`v1.1.0`) so **all 72 core + 18 bonus patterns** carry comprehensive **`model_answer` + `followup_answer`** with universal campus wording (zero single-campus jargon).
+- **Lecturer Portrait Support (`Panel Dosen`):** Supports private local `photo_data_uri` / `photo_url` with clean monogram fallback inside `dosen_pembahas_profile.json` (gitignored).
+
 * **`v1.0.1` (`2026-12-19`):** Added explicit **6 adaptive entry tracks (including Post-Proposal Fast-Track)** in `AGENTS.md`, `thesis-autopilot`, and `BEGINNER_GUIDE.md` so students who already passed Sempro can drop `Proposal.docx` and skip Phases 1A-5 immediately (auto-extracting campus formatting, RQs, and writing voice).
 
 ## `v1.0.0` (2026-12-19) - First Production Universal Release
