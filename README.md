@@ -66,14 +66,14 @@ Every campus differs. Before writing a single paragraph or generating a file, **
 
 ---
 
-## Included Assets (`29` Skills · `27` Scripts)
+## Included Assets (`29` Skills · `28` Scripts)
 
 * **`.agents/skills/` (`29` modular skills):**
   * **Thesis & Multi-Template:** `thesis-autopilot`, `universal-thesis-writer`, `thesis-template-adapter`, `sempro-defense-prep`, `thesis-pptx-builder`, `canva-thesis-studio`
   * **Bilingual Humanizers:** `humanizer-indonesia` (`MIT`), `humanizer-english` (`MIT`)
   * **Research & Review:** `gap-to-topic`, `research-ideation`, `research-design-helper`, `lit-review-assistant`, `literature-review`, `literature-triage-matrix`, `paper-summarize`, `paper-review`, `scientific-writing`, `research-hub`, `notion-research-sync`
   * **Methods & Visualization:** `working-with-data`, `statistical-analysis`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `survey-sem-psychometrics`, `qualitative-research`, `econ-visualization`, `scientific-visualization`
-* **`scripts/` (`27` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
+* **`scripts/` (`28` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
 
 ---
 
@@ -100,7 +100,7 @@ python scripts/update_kit.py
 
 ## Changelog
 
-Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.1.0` (`2026-12-20`)** — *Examiner-Ready Slides (20 min + full References + Lampiran), Animated Sempro Studio v2 (`Simulasi Paparan` + 3D Flashcards), `>= 50` Core Q&A & 90/90 Complete Pattern Answers*.
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.1.1` (`2026-12-24`)** - *Upgraded Smart PDF Reader (`read_pdf_smart.py` with 2-column order, `pdfplumber` tables, scan `[NEEDS_OCR]` gate)*, built on `v1.1.0` (*Examiner-Ready Slides, Animated Sempro Studio v2, `>= 50` Core Q&A & 90/90 Complete Pattern Answers*).
 
 ---
 
@@ -118,7 +118,16 @@ All PDF workflows route through an MIT-licensed, layout-aware PDF reader instead
 ## License & Third-Party Attributions
 
 * Original universal architecture, `university_profile.example.json` schema, builders, auditors, and documentation by Adam Fadhlurahman (`@adamfadhlurahman`) are licensed under the **MIT License** ([`LICENSE`](./LICENSE)).
-* Every bundled third-party skill uses an explicit permissive license (**MIT**, **Apache License 2.0**, or **CC0 1.0 Universal**) with original copyright headers and `LICENSE` / `NOTICE` files preserved inside each directory. See [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md).
+* Every bundled third-party skill uses an explicit permissive license (**MIT**, **Apache License 2.0**, or **CC0 1.0 Universal**) with original copyright headers and `LICENSE` / `NOTICE` files preserved inside each directory. Full attributions are itemized in [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md):
+
+| Upstream Project | Author / Maintainer | License | Bundled Modules |
+| :--- | :--- | :--- | :--- |
+| [`adhiprib/humanizer-indonesia`](https://github.com/adhiprib/humanizer-indonesia) | Pribadi Mumpuni Adhi (`@adhiprib`) | **MIT License** | `.agents/skills/humanizer-indonesia/` |
+| [`blader/humanizer`](https://github.com/blader/humanizer) | Siqi Chen (`@blader`) | **MIT License** | `.agents/skills/humanizer-english/` |
+| [`K-Dense-AI/scientific-agent-skills`](https://github.com/K-Dense-AI/scientific-agent-skills) | K-Dense Inc. (`@K-Dense-AI`) | **MIT License** | `literature-review`, `scientific-visualization`, `scientific-writing`, `statistical-analysis` |
+| [`WenyuChiou/ai-research-skills`](https://github.com/WenyuChiou/ai-research-skills) | Wenyu Chiou (`@WenyuChiou`) | **MIT License** | `gap-to-topic`, `research-design-helper`, `literature-triage-matrix`, `paper-review`, `paper-summarize`, `research-hub/references/` |
+| [`JonasWeinert/EconAgentSkills`](https://github.com/JonasWeinert/EconAgentSkills) | Jonas Weinert (`@JonasWeinert`) | **CC0 1.0 Universal** | `.agents/AGENT_POLICY.md`, `research-ideation`, `lit-review-assistant`, `working-with-data`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `econ-visualization` |
+| [`canva-sdks/canva-skills`](https://github.com/canva-sdks/canva-skills) | Canva | **Apache License 2.0** | `.agents/skills/canva-thesis-studio/` (`LICENSE` & `NOTICE` preserved) |
 
 ## Related Separate Repositories
 
