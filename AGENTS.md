@@ -31,3 +31,9 @@ Right after Phase 0A (extracting profile automatically from the user's guideline
 - **Sempro-Ready (`Phase 5C`):** `scripts/audit_sempro_readiness.py` + `scripts/build_sempro_studio.py` (`06. Output PPTX/Sempro_Defense_Studio.html`).
 - **Editable Slides (`Phase 5B` & `7B`):** `thesis-pptx-builder` & `canva-thesis-studio` (`university_clean`, `custom_adapted`, `canva_link`), audited by `scripts/verify_pptx.py` and `scripts/render_pptx_qa.py`.
 - **Safety:** Always respect `scripts/output_guard.py` (SHA-256 anti-overwrite check). If exit code `2` occurs because the user edited a `.docx`, `.tex`, or `.pptx` manually, STOP and ask before passing `--force`.
+
+## Smart PDF Reading Rule (`scripts/read_pdf_smart.py`)
+- For PDFs > 10 pages, run `python scripts/read_pdf_smart.py <file.pdf> --toc` first to inspect TOC and scan density.
+- Extract targeted pages with `--pages "1-5,12"` (uses `pymupdf4llm` -> 2-col `pymupdf` -> `pypdf`, cleans ligatures/headers, adds `[p. N]` anchors).
+- Use `--tables` (`pdfplumber`, MIT) for regression, financial, or regulatory annex tables.
+- If output prints `[NEEDS_OCR]`, NEVER guess content: pass `--render-png <dir>` and inspect the rendered PNGs visually.

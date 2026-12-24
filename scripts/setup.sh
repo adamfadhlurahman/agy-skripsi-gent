@@ -9,7 +9,7 @@ if [ -z "$PY" ]; then
 fi
 
 "$PY" -m pip install --upgrade pip --quiet
-"$PY" -m pip install python-docx lxml python-pptx Pillow matplotlib numpy pandas --quiet
+"$PY" -m pip install -r requirements.txt --quiet
 
 if [ ! -f "thesis_config.json" ] && [ -f "thesis_config.example.json" ]; then
   cp thesis_config.example.json thesis_config.json

@@ -18,3 +18,8 @@
 * **Zotero Desktop & Local API** (AGPL-3.0, Corporation for Digital Scholarship)
 * **Mendeley / EndNote / JabRef / Paperpile** (via `.bib` / `.ris` / CSL-JSON export)
 * **`paper-search-mcp`**, **`zotero-mcp`**, **`mendeley-mcp`**, **`notebooklm-mcp`**, **`openecon-data`**
+
+## External PDF Dependencies (Installed via pip, Not Bundled)
+- `pdfplumber` (MIT License) for structured Markdown table extraction.
+- `pypdf` (BSD-3-Clause License) as pure-Python fallback.
+- `pymupdf` & optional `pymupdf4llm` (AGPL-3.0, Artifex Software) invoked strictly as external user-installed Python packages (no AGPL source code is copied or vendored in this MIT repository).

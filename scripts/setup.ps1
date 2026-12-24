@@ -8,7 +8,7 @@ if (-not (Get-Command python -ErrorAction SilentlyContinue)) {
 }
 
 python -m pip install --upgrade pip --quiet
-python -m pip install python-docx lxml python-pptx Pillow matplotlib numpy pandas --quiet
+python -m pip install -r requirements.txt --quiet
 
 if (-not (Test-Path "thesis_config.json") -and (Test-Path "thesis_config.example.json")) {
     Copy-Item "thesis_config.example.json" "thesis_config.json"
