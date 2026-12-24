@@ -1,5 +1,10 @@
 # Changelog (`agy-skripsi-gent`)
 
+## `v1.1.1` (2026-12-24) - Upgraded Smart PDF Reader
+- Added MIT-licensed `scripts/read_pdf_smart.py`: TOC/scan-density inspection (`--toc`), 2-column reading order (`pymupdf4llm` -> `pymupdf` -> `pypdf`), ligature/hyphen/running-header cleanup, `[p. N]` anchors, `pdfplumber` Markdown tables (`--tables`), and scanned PDF gate (`[NEEDS_OCR]` + `--render-png`).
+- Added `requirements.txt` and updated `scripts/setup.ps1` / `setup.sh` to install `-r requirements.txt` cleanly (with safe `pymupdf4llm==0.3.4` pin note for Python 3.14+/3.15+ avoiding `onnxruntime` build issues).
+- Updated `AGENTS.md`, `THIRD_PARTY_NOTICES.md`, and `README.md`.
+
 ## `v1.1.0` (2026-12-20) - Examiner-Ready Slides, 20-Min Default & Animated Sempro Studio v2 (`STUN v1.7.0` Parity)
 - **Examiner-Ready Slides (`slide-blueprints.md`, `canva-craft-playbook.md`, `verify_pptx.py`):** `20 menit` default presentation pace (timing inside Speaker Notes & Studio only — **zero visible footer timers**), zero cover meta pills or internal audit/AI jargon on slide faces, mandatory complete **Daftar Pustaka / References** (2–3 clean 2-column slides), and **`Lampiran / Appendix 1..N`** naming (never `"Backup"`). `verify_pptx.py` now warns automatically on footer timers and internal meta leaks.
 - **Redesigned `Sempro_Defense_Studio.html` v2.0 (`build_sempro_studio.py`):** Warm cream-espresso-orange animated editorial aesthetic (zero CDN, ambient orbs, scroll reveals, animated count-ups, SVG progress rings, sliding tab indicator, **3D Flashcards**, warm light/dark mode, `@media print` PDF).
