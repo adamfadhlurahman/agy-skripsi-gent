@@ -1,5 +1,10 @@
 # agy-skripsi-gent
 
+[![CI](https://github.com/adamfadhlurahman/agy-skripsi-gent/actions/workflows/ci.yml/badge.svg)](https://github.com/adamfadhlurahman/agy-skripsi-gent/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/adamfadhlurahman/agy-skripsi-gent?color=brightgreen)](https://github.com/adamfadhlurahman/agy-skripsi-gent/releases/latest)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 **Universal end-to-end AI thesis starter kit for ANY university (`D3`, `D4`, `S1`, `S2`) in `Bahasa Indonesia` & `English`.**
 
 Openly built from the battle-tested thesis workflow of [`agy-skripsi-stun`](https://github.com/adamfadhlurahman/agy-skripsi-stun) and the multi-template Word + LaTeX engine of [`researched-e2e`](https://github.com/adamfadhlurahman/researched-e2e), **completely de-branded from any single institution** so students from UI, UGM, ITB, IPB, Unair, Undip, ITS, Brawijaya, Unpad, UIN, Telkom, Binus, PKN STAN, regional PTS, and international universities can run the entire journey from **zero idea** to **submission-ready `.docx` / Overleaf LaTeX**, **administrative forms**, **offline `Sempro_Defense_Studio.html`**, and **editable `.pptx`/Canva defense slides**.
