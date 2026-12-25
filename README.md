@@ -66,14 +66,14 @@ Every campus differs. Before writing a single paragraph or generating a file, **
 
 ---
 
-## Included Assets (`29` Skills · `28` Scripts)
+## Included Assets (`29` Skills · `29` Scripts)
 
 * **`.agents/skills/` (`29` modular skills):**
   * **Thesis & Multi-Template:** `thesis-autopilot`, `universal-thesis-writer`, `thesis-template-adapter`, `sempro-defense-prep`, `thesis-pptx-builder`, `canva-thesis-studio`
   * **Bilingual Humanizers:** `humanizer-indonesia` (`MIT`), `humanizer-english` (`MIT`)
   * **Research & Review:** `gap-to-topic`, `research-ideation`, `research-design-helper`, `lit-review-assistant`, `literature-review`, `literature-triage-matrix`, `paper-summarize`, `paper-review`, `scientific-writing`, `research-hub`, `notion-research-sync`
   * **Methods & Visualization:** `working-with-data`, `statistical-analysis`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `survey-sem-psychometrics`, `qualitative-research`, `econ-visualization`, `scientific-visualization`
-* **`scripts/` (`28` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
+* **`scripts/` (`29` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `verify_glossary_sources.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
 
 ---
 
@@ -100,7 +100,7 @@ python scripts/update_kit.py
 
 ## Changelog
 
-Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.1.1` (`2026-12-24`)** - *Upgraded Smart PDF Reader (`read_pdf_smart.py` with 2-column order, `pdfplumber` tables, scan `[NEEDS_OCR]` gate)*, built on `v1.1.0` (*Examiner-Ready Slides, Animated Sempro Studio v2, `>= 50` Core Q&A & 90/90 Complete Pattern Answers*).
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.2.0` (`2026-12-25`)** - *Verified PDF Glossary (`verify_glossary_sources.py`), Studio `v3.5` (`Mode Baca Utuh`, `--slides-dir`, `meta.schedule`), & 100% Native Editable Slide Rules (`STUN v1.8.0` parity)*, built on `v1.1.1` (*Smart PDF Reader*) and `v1.1.0` (*Examiner-Ready Slides, Animated Studio v2 & 90/90 Complete Pattern Answers*).
 
 ---
 
