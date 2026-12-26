@@ -59,21 +59,21 @@ Every campus differs. Before writing a single paragraph or generating a file, **
 | **Phase 4** | Research Blueprint (RQs, variables/informant protocol, data map, outline). | Yes (existing outline) |
 | **Phase 5** | Proposal Chapters I-III, bilingual audit (`audit_manuscript.py`), `Proposal_Thesis.docx` (or LaTeX/Overleaf), and standalone forms (`build_form_docx.py`). | Yes (existing Blueprint) |
 | **Phase 5B *(Optional)*** | Editable **12 core + 5 backup Q&A Proposal slides** across 3 tracks (`university_clean`, `custom_adapted`, `canva_link`). | After Proposal |
-| **Phase 5C *(Sempro-Ready)*** | Pre-Sempro 12-check Golden Thread audit (`audit_sempro_readiness.py`), anonymized 90-pattern Q&A bank (`72` core + `18` optional bonus), private local examiner background profiling (gitignored), and offline **`Sempro_Defense_Studio.html`** (Mock-Sidang timer, Citation Proof Vault, 30s glossary, Revision Tracker, `@media print` PDF). | Before Sempro |
+| **Phase 5C *(Sempro-Ready)*** | Pre-Sempro 12-check Golden Thread audit (`audit_sempro_readiness.py`), anonymized 90-pattern Q&A bank (`72` core + `18` optional bonus), private local examiner background profiling (gitignored), and offline **`Sempro_Defense_Studio.html`** (`v3.6` all-device responsive for phone/tablet/desktop, 1-click HTML download with progress snapshot, Web Share API, Progress JSON sync, local Wi-Fi QR via `share_sempro.py`, Mock-Sidang timer, Citation Proof Vault, Kamus Utuh Pra-Sempro, Revision Tracker, `@media print` PDF). | Before Sempro |
 | **Phase 6** | Quantitative econometrics, PLS-SEM/survey, qualitative coding, or simulation + 300 DPI figures + Chapters IV-V + Abstract(s). | Yes (post-Sempro) |
 | **Phase 7** | Final Thesis (`.docx` or LaTeX/Overleaf) with XML/metadata verification (`verify_thesis_docx.py`) and SHA-256 overwrite protection (`output_guard.py`). | Yes (existing Chapters I-V) |
 | **Phase 7B *(Optional)*** | Final Defense `.pptx` or Canva deck with Chapters I-V findings, robustness verdicts, Speaker Notes, and PNG visual QA. | Before Final Defense |
 
 ---
 
-## Included Assets (`29` Skills · `29` Scripts)
+## Included Assets (`29` Skills · `30` Scripts)
 
 * **`.agents/skills/` (`29` modular skills):**
   * **Thesis & Multi-Template:** `thesis-autopilot`, `universal-thesis-writer`, `thesis-template-adapter`, `sempro-defense-prep`, `thesis-pptx-builder`, `canva-thesis-studio`
   * **Bilingual Humanizers:** `humanizer-indonesia` (`MIT`), `humanizer-english` (`MIT`)
   * **Research & Review:** `gap-to-topic`, `research-ideation`, `research-design-helper`, `lit-review-assistant`, `literature-review`, `literature-triage-matrix`, `paper-summarize`, `paper-review`, `scientific-writing`, `research-hub`, `notion-research-sync`
   * **Methods & Visualization:** `working-with-data`, `statistical-analysis`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `survey-sem-psychometrics`, `qualitative-research`, `econ-visualization`, `scientific-visualization`
-* **`scripts/` (`29` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `verify_glossary_sources.py`, `build_sempro_studio.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
+* **`scripts/` (`30` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `verify_glossary_sources.py`, `build_sempro_studio.py`, `share_sempro.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
 
 ---
 
@@ -100,7 +100,7 @@ python scripts/update_kit.py
 
 ## Changelog
 
-Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.2.0` (`2026-12-25`)** - *Verified PDF Glossary (`verify_glossary_sources.py`), Studio `v3.5` (`Mode Baca Utuh`, `--slides-dir`, `meta.schedule`), & 100% Native Editable Slide Rules (`STUN v1.8.0` parity)*, built on `v1.1.1` (*Smart PDF Reader*) and `v1.1.0` (*Examiner-Ready Slides, Animated Studio v2 & 90/90 Complete Pattern Answers*).
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.2.2` (`2026-12-26`)** - *All-Device Responsive Sempro Studio `v3.6` & Local Wi-Fi QR Share (`share_sempro.py` / `--serve-qr`, `STUN v1.8.3` parity)*, built on `v1.2.1` (*Open-Access-First Auto-Download & Local-PDF Gate*), `v1.2.0` (*Verified PDF Glossary & Native Editable Slide Rules*), and `v1.1.1` (*Smart PDF Reader*).
 
 ---
 

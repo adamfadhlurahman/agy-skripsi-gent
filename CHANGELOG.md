@@ -1,5 +1,17 @@
 # Changelog (`agy-skripsi-gent`)
 
+## `v1.2.2` (2026-12-26) - All-Device Responsive Sempro Studio v3.6 & Multi-Device Share / Local Wi-Fi QR (`STUN v1.8.3` Parity)
+- **Full 3-state responsive layout (`scripts/build_sempro_studio.py` v3.6):**
+  - Safe-area insets (`viewport-fit=cover`, `env(safe-area-inset-*)`), `overflow-x: clip`, `min-width: 0`, `overflow-wrap: anywhere`, and zero horizontal overflow across phones, tablets, and desktops (`360px`, `500px`, `768px`, `1024px`, `1280px`).
+  - `Panel Dosen` & `grid-3` reflow cleanly (`3 -> 2 -> 1` columns); wide tables (`Matriks Benang Merah` & `Citation Proof Vault`) automatically reflow into **labeled stacked cards** on `<= 720px` while staying standard tables on tablet, desktop, and `@media print`.
+  - `Simulasi Paparan` moves timer controls directly above the slide preview on phone/tablet with `>= 44 px` touch targets and auto-scroll active slide pills.
+  - **3D Flashcards (`Bank Q&A` & `Kamus Utuh`)** switch to **CSS Grid stacking (`grid-area: 1 / 1`)** so cards grow naturally without clipping, plus left/right mobile swipe gestures.
+  - **WCAG AA & accessibility:** light-mode accent `#C2410C` (`>= 4.65:1`), dark-mode `var(--accent-ink)` (`7.30:1`), `16px` mobile inputs (prevents iOS auto-zoom), `aria-label` controls, inline SVG favicon (0 console errors), and safe `data-term` event delegation.
+- **Simple multi-device sharing (`Bagikan / HP` modal + `scripts/share_sempro.py`):**
+  - 1-click **Unduh File HTML Offline** with optional **"Sertakan progres latihan saat ini"** snapshot (`semproSeedState`).
+  - **Web Share API (`Kirim Langsung`)** on supported browsers + **Export / Import Progress JSON** sync across laptop and phone.
+  - New stdlib-only **`scripts/share_sempro.py`** (zero pip installs) & **`--serve-qr`** flag: read-only single-file local Wi-Fi server (other paths return `404`) with ISO/IEC 18004 pure-Python **QR Code SVG/ASCII** rendered in `/__share` and automatically inside the `Bagikan / HP` modal.
+
 ## `v1.2.1` (2026-12-26) - Open-Access-First Auto-Download & Local-PDF Citation Gate
 - **Upgraded `scripts/search_papers.py` v2.0 (MIT, stdlib-only):**
   - Default behavior now enforces `--oa-only` ON and auto-downloads verified full-text PDFs into `01. Literature/` (`--download` ON by default; pass `--include-paywalled` or `--no-download` only when explicitly requested).
