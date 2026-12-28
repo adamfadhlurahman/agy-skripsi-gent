@@ -1,5 +1,11 @@
 # Changelog (`agy-skripsi-gent`)
 
+## `v1.2.3` (2026-12-28) - Smart PDF Reader v2.0 (Automated Table QA & Page-Split Detection)
+- **Upgraded `scripts/read_pdf_smart.py` v2.0 (MIT):**
+  - Removed unnecessary `pymupdf` import from `--tables` so table extraction runs purely on `pdfplumber` (MIT, zero AGPL dependency required).
+  - Added `validate_table()` running **before** Markdown right-padding: flags `ragged_rows`, `merged_cell_suspect` (header `colspan` / body `rowspan` `None` gaps), `high_empty_ratio`, `numeric_drift` (shifted prose or collapsed adjacent decimal numbers), `empty_header`, and `single_col_table`.
+  - Added `detect_page_splits()` (`repeated_header` / `headerless_continuation`), opt-in `--stitch-tables` (merges verified `repeated_header` chains with `[p. X-Y]` provenance), `--json` for `--tables`, and `--strict-tables` (exit code `2` on `TABLE_NEEDS_VISUAL_CHECK`).
+
 ## `v1.2.2` (2026-12-26) - All-Device Responsive Sempro Studio v3.6 & Multi-Device Share / Local Wi-Fi QR (`STUN v1.8.3` Parity)
 - **Full 3-state responsive layout (`scripts/build_sempro_studio.py` v3.6):**
   - Safe-area insets (`viewport-fit=cover`, `env(safe-area-inset-*)`), `overflow-x: clip`, `min-width: 0`, `overflow-wrap: anywhere`, and zero horizontal overflow across phones, tablets, and desktops (`360px`, `500px`, `768px`, `1024px`, `1280px`).
