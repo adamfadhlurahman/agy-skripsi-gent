@@ -66,14 +66,15 @@ Every campus differs. Before writing a single paragraph or generating a file, **
 
 ---
 
-## Included Assets (`29` Skills · `30` Scripts)
+## Included Assets (`29` Skills · `32` Scripts)
 
 * **`.agents/skills/` (`29` modular skills):**
   * **Thesis & Multi-Template:** `thesis-autopilot`, `universal-thesis-writer`, `thesis-template-adapter`, `sempro-defense-prep`, `thesis-pptx-builder`, `canva-thesis-studio`
   * **Bilingual Humanizers:** `humanizer-indonesia` (`MIT`), `humanizer-english` (`MIT`)
   * **Research & Review:** `gap-to-topic`, `research-ideation`, `research-design-helper`, `lit-review-assistant`, `literature-review`, `literature-triage-matrix`, `paper-summarize`, `paper-review`, `scientific-writing`, `research-hub`, `notion-research-sync`
   * **Methods & Visualization:** `working-with-data`, `statistical-analysis`, `python-panel-data`, `r-econometrics`, `stata-data-cleaning`, `stata-regression`, `survey-sem-psychometrics`, `qualitative-research`, `econ-visualization`, `scientific-visualization`
-* **`scripts/` (`30` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `verify_glossary_sources.py`, `build_sempro_studio.py`, `share_sempro.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
+* **`scripts/` (`32` files):** `build_thesis_docx.py`, `build_paper_docx.py`, `inspect_docx_template.py`, `build_thesis_latex.py`, `build_paper_latex.py`, `inspect_latex_template.py`, `build_form_docx.py`, `verify_thesis_docx.py`, `audit_manuscript.py`, `audit_sempro_readiness.py`, `verify_glossary_sources.py`, `build_sempro_studio.py`, `share_sempro.py`, `export_quant_bundle.py`, `export_qual_bundle.py`, `pptx_kit.py`, `inspect_pptx_design.py`, `verify_pptx.py`, `render_pptx_qa.py`, `snap_canvas_bg.py`, `read_pdf_smart.py`, `search_papers.py`, `build_zotero_map.py`, `generate_citation_specs.py`, `extract_voice_sample.py`, `sync_notion.py`, `update_word_fields.py`, `output_guard.py`, `setup_check.py`, `setup.ps1`, `setup.sh`, `update_kit.py`.
+* **Quant & Qual App Bridges:** Cross-check results directly in **Stata, SPSS, EViews, R/RStudio, Jamovi, JASP, SmartPLS, NVivo, ATLAS.ti, MAXQDA, QualCoder, Taguette, or Dedoose** via built-in exporters + optional live MCP guide in [`docs/QUANT_QUAL_APPS.md`](./docs/QUANT_QUAL_APPS.md).
 
 ---
 
@@ -100,7 +101,7 @@ python scripts/update_kit.py
 
 ## Changelog
 
-Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.2.3` (`2026-12-28`)** - *Smart PDF Reader `v2.0` (Automated Table QA, Page-Split Detection, zero-`pymupdf` `--tables`, `--strict-tables`)*, built on `v1.2.2` (*All-Device Responsive Sempro Studio `v3.6` & Local Wi-Fi QR Share*), `v1.2.1` (*Open-Access-First Auto-Download & Local-PDF Gate*), and `v1.2.0` (*Verified PDF Glossary*).
+Full release notes live in [`CHANGELOG.md`](./CHANGELOG.md). Current release: **`v1.3.0` (`2026-12-31`)** - *Quantitative & Qualitative App Bridges (`export_quant_bundle.py`, REFI-QDA `export_qual_bundle.py`, `docs/QUANT_QUAL_APPS.md`, desktop app auto-detection in `setup_check.py`)*, built on `v1.2.3` (*Smart PDF Reader `v2.0` Table QA*), `v1.2.2` (*All-Device Responsive Sempro Studio `v3.6` & Local Wi-Fi QR Share*), and `v1.2.1` (*Open-Access-First Auto-Download*).
 
 ---
 
